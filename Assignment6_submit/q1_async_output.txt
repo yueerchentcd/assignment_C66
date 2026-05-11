@@ -1,0 +1,10 @@
+Num hardware threads = 4
+Dot product (serial). Answer = 3154.5629996933567
+Elapsed time : 55ms
+
+Dot product parallel async: dot_prod = 3154.562999693627
+Elapsed time : 24ms
+
+Dot Product parallel threads & packaged task = 3154.562999693627
+Elapsed time : 24ms
+

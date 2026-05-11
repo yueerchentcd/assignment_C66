@@ -1,0 +1,4 @@
+On Processor 0        : Payoff 21.203944 Variance 2720.0788 ITM 0.3373772
+Received from Processor 1: Payoff 21.227264 Variance 2722.5546 ITM 0.3375105
+Received from Processor 2: Payoff 21.230748 Variance 2724.5355 ITM 0.3375036
+Received from Processor 3: Payoff 21.230236 Variance 2728.8660 ITM 0.3374587

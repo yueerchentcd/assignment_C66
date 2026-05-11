@@ -1,0 +1,7 @@
+For Question 1, I compared the serial dot product, the std::async implementation, and the std::packaged_task with std::thread implementation.
+
+With std::launch::async, the serial version took about 55 ms, while both the std::async version and the packaged_task/thread version took about 24 ms. This shows a clear speedup because the dot product was split into three independent partial inner products which could run concurrently.
+
+With std::launch::deferred, the serial version took about 54 ms and the std::async version also took about 54 ms. This is expected because deferred async tasks are not executed immediately on separate threads; they only run when get() is called. Therefore, the deferred async version behaves much more like the serial version.
+
+The packaged_task/thread version still took about 24 ms because it explicitly created three std::thread objects. The numerical answers agree up to very small floating-point roundoff differences. These differences are expected because the summation order changes in the parallel versions.

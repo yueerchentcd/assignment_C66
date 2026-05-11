@@ -1,0 +1,10 @@
+Q3 was compiled and run on Seagull using OpenMPI and Boost.MPI.
+
+The program uses Boost.MPI to run four processes. Each process receives the same
+seed sequence but skips ahead in the random number stream according to its rank.
+Each process simulates arithmetic Asian call option payoffs using std::valarray.
+
+The Stats struct is serialized so that each process can send its mean payoff,
+biased variance, in-the-money fraction, and processor rank back to rank 0.
+
+The results from the four processes are close but not identical, which is expected because each process uses a different block of random numbers.

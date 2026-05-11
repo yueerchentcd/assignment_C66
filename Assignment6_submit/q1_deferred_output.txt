@@ -1,0 +1,10 @@
+Num hardware threads = 4
+Dot product (serial). Answer = -10319.069621096709
+Elapsed time : 55ms
+
+Dot product parallel deferred: dot_prod = -10319.069621094763
+Elapsed time : 55ms
+
+Dot Product parallel threads & packaged task = -10319.069621094763
+Elapsed time : 24ms
+

@@ -1,0 +1,4 @@
+Serial time: 245ms
+
+Parallelised time 199ms
+
